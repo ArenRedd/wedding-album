@@ -55,13 +55,15 @@ uploaded** — the AI edits previews, the renderer always composites the origina
   <img src="docs/demo.gif" width="900" alt="wedding-album rendered 12x36 spreads and review gallery" />
 </p>
 
-> **Interactive Architecture:** Click the diagram below to launch the [live interactive architecture explorer](https://arenredd.github.io/wedding-album/architecture.html), or read [architecture.md](architecture.md).
+## Architecture
 
 <p align="center">
   <a href="https://arenredd.github.io/wedding-album/architecture.html">
-    <img src="docs/architecture-demo.gif" width="900" alt="wedding-album interactive architecture diagram" />
+    <img src="docs/architecture.svg" width="880" alt="wedding-album interactive architecture diagram" />
   </a>
 </p>
+
+> Click the diagram to open the [live interactive explorer](https://arenredd.github.io/wedding-album/architecture.html) or read [architecture.md](architecture.md).
 
 ```
 originals ──► ingest ──► analyze ──► select ──► design ──► render ──► album/
