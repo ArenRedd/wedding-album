@@ -1,4 +1,42 @@
-# wedding-album
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/surface.svg?title=wedding-album&subtitle=Offline-First+AI+Wedding+Album+%26+300+DPI+Renderer&logo=python&mode=dark" />
+    <img alt="wedding-album — Offline-First AI Wedding Album & 300 DPI Renderer" src="https://shieldcn.dev/header/surface.svg?title=wedding-album&subtitle=Offline-First+AI+Wedding+Album+%26+300+DPI+Renderer&logo=python&mode=light" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ArenRedd/wedding-album/stargazers">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/ArenRedd/wedding-album.svg?variant=secondary&mode=dark" />
+      <img alt="GitHub stars" src="https://shieldcn.dev/github/stars/ArenRedd/wedding-album.svg?variant=secondary&mode=light" />
+    </picture>
+  </a>
+  <a href="https://github.com/ArenRedd/wedding-album/commits/main">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/last-commit/ArenRedd/wedding-album.svg?variant=secondary&mode=dark" />
+      <img alt="GitHub last commit" src="https://shieldcn.dev/github/last-commit/ArenRedd/wedding-album.svg?variant=secondary&mode=light" />
+    </picture>
+  </a>
+  <a href="https://www.python.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Python-3.11%2B-blue.svg?variant=secondary&logo=python&mode=dark" />
+      <img alt="Python 3.11+" src="https://shieldcn.dev/badge/Python-3.11%2B-blue.svg?variant=secondary&logo=python&mode=light" />
+    </picture>
+  </a>
+  <a href="https://opencv.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/OpenCV-YuNet_%2B_SFace-green.svg?variant=secondary&logo=opencv&mode=dark" />
+      <img alt="OpenCV YuNet + SFace" src="https://shieldcn.dev/badge/OpenCV-YuNet_%2B_SFace-green.svg?variant=secondary&logo=opencv&mode=light" />
+    </picture>
+  </a>
+  <a href="https://github.com/ArenRedd/wedding-album">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Mode-Offline_Ready-emerald.svg?variant=secondary&mode=dark" />
+      <img alt="Offline Ready" src="https://shieldcn.dev/badge/Mode-Offline_Ready-emerald.svg?variant=secondary&mode=light" />
+    </picture>
+  </a>
+</p>
 
 AI-assisted, **fully local** Indian-wedding album design and print rendering.
 
