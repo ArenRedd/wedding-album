@@ -55,7 +55,13 @@ uploaded** — the AI edits previews, the renderer always composites the origina
   <img src="docs/demo.gif" width="900" alt="wedding-album rendered 12x36 spreads and review gallery" />
 </p>
 
-> **Interactive Architecture:** Open [architecture.html](architecture.html) in a browser for an interactive walkthrough of the Offline Heuristic vs Vision AI pipeline, or read [architecture.md](architecture.md).
+> **Interactive Architecture:** Click the diagram below to launch the [live interactive architecture explorer](https://arenredd.github.io/wedding-album/architecture.html), or read [architecture.md](architecture.md).
+
+<p align="center">
+  <a href="https://arenredd.github.io/wedding-album/architecture.html">
+    <img src="docs/architecture-demo.gif" width="900" alt="wedding-album interactive architecture diagram" />
+  </a>
+</p>
 
 ```
 originals ──► ingest ──► analyze ──► select ──► design ──► render ──► album/
